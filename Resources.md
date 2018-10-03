@@ -40,6 +40,7 @@ Here are some helpful resources on getting started with contributing to this pro
 ### C++
 
 1. [C++ Reference](http://www.cplusplus.com/)
+2. [C++ Tutorial](https://www.learncpp.com/)
 
 
 
