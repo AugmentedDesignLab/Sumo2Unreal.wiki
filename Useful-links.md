@@ -1,4 +1,4 @@
-List of useful guidelines and resources relevant to this project. 
+List of useful links relevant to this project. 
 
 ### [Setting up git for an unreal project](https://answers.unrealengine.com/questions/16787/how-to-setup-git-for-an-ue4-project.html)
 
