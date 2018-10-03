@@ -1,4 +1,3 @@
-# Resources 
 Here are some helpful resources on getting started with contributing to this project. This project is created using SUMO traffic simulator and Unreal Engine 4.18. The IDE used for programming is Visual Studio 2017. Other References include the CARLA simulator. 
 
 ### SUMO 
