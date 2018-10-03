@@ -23,6 +23,8 @@ Here are some helpful links and resources on getting started with contributing t
 
 4. [Udemy Course (C++)](https://www.udemy.com/unrealcourse/)
 
+5. [Stack overflow like forum for UE4](https://answers.unrealengine.com/spaces/23/view.html)
+
 ### Carla
 >  CARLA has been developed from the ground up to support development, training, and validation of autonomous urban driving systems. In addition to open-source code and protocols, CARLA provides open digital assets (urban layouts, buildings, vehicles) that were created for this purpose and can be used freely. The simulation platform supports flexible specification of sensor suites and environmental conditions.
 
@@ -35,5 +37,11 @@ Here are some helpful links and resources on getting started with contributing t
 ### Visual Studio IDE 
 
 1. [Visual Studio](https://visualstudio.microsoft.com/vs/) 
+
+### C++
+
+1. [C++ Reference](http://www.cplusplus.com/)
+
+
 
 
