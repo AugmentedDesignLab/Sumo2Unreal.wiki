@@ -1,6 +1,6 @@
 ## How to run this code - 
 
-1. Check if you have the requirements on your computer
+1. Check if you have the[requirements](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Requirements) on your computer
 2. Right click on the .uproject file and select "Generate visual studio files"
 3. Open the visual studio solution. You can run the code on the unreal editor by clicking on the "Local Windows Debugger" option. 
 4. Once the editor is open select the "ParseXML" option. 
