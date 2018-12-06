@@ -2,7 +2,7 @@ Welcome to the Sumo2Unreal wiki! This is an Unreal Engine 4.18 importer plugin f
 
 ## Before running the code - 
 
-1. Make sure the [requirements](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Requirements) are fulfilled.
+1. Make sure the [requirements](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Requirements) are fulfilled (Assumption is that you have a windows environment).
 
 2. Have a look at the [instructions](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Instructions-to-Run) on how to run the project. 
 
