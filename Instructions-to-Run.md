@@ -9,11 +9,3 @@
 ![Parse-xml](https://github.com/AugmentedDesignLab/Sumo2Unreal/blob/master/S2U_Screenshots/parseXMLButton.png)  
 5. Browse to your SUMO XML file on your device (created using netgenerate). Click Open. 
 6. You should see the mesh actors spawned in a well-lit background as shown in the READMe of this repository (You can compare the shape of the road network to the one run using NetEdit). 
-
-(Optional) If you want to see the debug print statements all you need to do is **uncomment** these lines of code in ParseXML.cpp - 
-```
-GEngine->Exec(nullptr, TEXT("Log LogTemp off"));
-GEngine->Exec(nullptr, TEXT("Log LogEngine off"));
-```
-
- 
