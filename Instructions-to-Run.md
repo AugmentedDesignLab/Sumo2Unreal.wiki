@@ -3,7 +3,7 @@
 1. Check if you have the [requirements](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Requirements) on your computer
 2. After cloning the repository, right click on the .uproject file and select "Generate visual studio files".
 ![generate-files](https://github.com/AugmentedDesignLab/Sumo2Unreal/blob/master/S2U_Screenshots/generate_files.png)
-3. Open the visual studio solution. You can run the code on the unreal editor by clicking on the "Local Windows Debugger" option.
+3. Open the visual studio solution. You can run the code on the unreal editor by clicking on the "Local Windows Debugger" option ([check this](https://answers.unrealengine.com/questions/210241/visual-studio-not-able-to-debug.html)).
 ![green-play](https://github.com/AugmentedDesignLab/Sumo2Unreal/blob/master/S2U_Screenshots/play_button.png) 
 4. Once the editor is open select the "ParseXML" option. Also, the starting viewport should look like this - 
 ![Parse-xml](https://github.com/AugmentedDesignLab/Sumo2Unreal/blob/master/S2U_Screenshots/parseXMLButton.png)  
