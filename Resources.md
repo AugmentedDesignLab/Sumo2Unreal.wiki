@@ -1,4 +1,4 @@
-Here are some helpful resources on getting started with contributing to this project. This project is created using SUMO traffic simulator and Unreal Engine 4.18. The IDE used for programming is Visual Studio 2017. Other References include the CARLA simulator. 
+Here are some helpful resources on getting started with contributing to this project. This project is created using SUMO traffic simulator and Unreal Engine 4.20.3. The IDE used for programming is Visual Studio 2017. Other References include the CARLA simulator. 
 
 ### SUMO 
 > "Simulation of Urban MObility", or "SUMO" for short, is an open source, microscopic, multi-modal traffic simulation. It allows to simulate how a given traffic demand which consists of single vehicles moves through a given road network [1].
