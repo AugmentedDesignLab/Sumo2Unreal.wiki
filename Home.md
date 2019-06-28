@@ -1,7 +1,7 @@
 Welcome to the Sumo2Unreal wiki! This is an Unreal Engine 4.20.3 importer plugin for [SUMO](http://sumo.dlr.de/wiki/Sumo_at_a_Glance)'s .net.xml road network files into the Unreal Engine 4 environment. This is important to bridge the capabilities of SUMO as a road network generator/convertor and traffic simulator to the Unreal Engine which is the preferred choice to create simulation software for testing self-driving cars.
 ## Before running the code - 
 
-1. Make sure the [requirements](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Requirements) are fulfilled (Assumption is that you have a windows environment).
+1. Make sure that the requirements are fulfilled (Assumption is that you have a windows environment).
 
 2. Have a look at the [instructions](https://github.com/AugmentedDesignLab/Sumo2Unreal/wiki/Instructions-to-Run) on how to run the project. 
 
